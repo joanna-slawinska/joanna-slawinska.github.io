@@ -10,11 +10,13 @@ operator-theoretic methods for understanding and predicting complex nonlinear sy
 applications ranging from weather and climate to plasma physics and neuroscience. I work with
 collaborators in mathematics, physics, computer science, engineering and domain sciences.
 
-I got my degrees at the Faculty of Physics of the University of Warsaw. I took my M.S. in Physics
-with Honors in 2005, at the Astronomical Observatory, working in astrophysics on asteroseismology
-under Wojciech A. Dziembowski; that work led to a study of the regular pulsation of two luminous
-blue variable stars in NGC 300. I stayed in Warsaw for my Ph.D., taken in 2011 at the Institute of
-Geophysics in computational geophysics and fluid dynamics, with a dissertation on the impact of
+I got my degrees at the Department of Physics of the University of Warsaw. I took my M.S. in Physics
+with Honors in 2005 at its Institute of Astronomy, located in the Warsaw Observatory, working in
+astrophysics on asteroseismology under Prof. Wojciech A. Dziembowski, a world-renowned expert in
+stellar pulsations and evolution and the Polish founder of astero- and helioseismology. That work
+led to a study of the regular pulsation of two luminous blue variable stars in NGC 300. I stayed in
+Warsaw for my Ph.D., taken in 2011 at the Institute of Geophysics of the same department, in
+computational geophysics and fluid dynamics, with a dissertation on the impact of
 entrainment and mixing on the optical properties of shallow cumulus clouds. Throughout those years I
 spent roughly half of each year at the National Center for Atmospheric Research (NCAR) in Boulder,
 Colorado, where my mentor was Dr. Wojciech W. Grabowski, a senior researcher there. In 2025 I
