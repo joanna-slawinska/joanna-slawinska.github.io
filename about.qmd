@@ -7,8 +7,10 @@ I am a Research Assistant Professor in the Department of Mathematics at Dartmout
 
 I research complex and physical systems using a plethora of tools, including data-driven and
 operator-theoretic methods for understanding and predicting complex nonlinear systems, with
-applications ranging from weather and climate to plasma physics and neuroscience. I work with
-collaborators in mathematics, physics, computer science, engineering and domain sciences.
+applications ranging from weather and climate to plasma physics and neuroscience. Earlier in my
+career I worked in computational fluid dynamics, and I have run large simulations and data analyses
+on supercomputers throughout. I work with collaborators in mathematics, physics, computer science,
+engineering and domain sciences.
 
 I got my degrees at the Department of Physics of the University of Warsaw. I took my M.S. in Physics
 with Honors in 2005 at its Institute of Astronomy, located in the Warsaw Observatory, working in
