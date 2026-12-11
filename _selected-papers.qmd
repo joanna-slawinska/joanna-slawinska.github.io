@@ -76,7 +76,7 @@ the Stepanoff flow and the Lorenz 63 system, and connects naturally to quantum c
 :::
 
 ::: {.paper}
-[2026 · *SIAM Journal on Applied Dynamical Systems* · in press]{.paper-meta}
+[2026 · *SIAM Journal on Applied Dynamical Systems* **25**, 3048–3093]{.paper-meta}
 
 ### Learning dynamical systems with the spectral exterior calculus
 
@@ -95,6 +95,7 @@ system. We prove convergence in the limit of large data and illustrate the metho
 ```
 
 [arXiv:2505.06061](https://arxiv.org/abs/2505.06061){.btn .btn-outline-primary .btn-sm}
+[doi:10.1137/25M1759197](https://epubs.siam.org/doi/full/10.1137/25M1759197){.btn .btn-outline-primary .btn-sm}
 :::
 
 ::: {.paper}
