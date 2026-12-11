@@ -22,15 +22,22 @@ mixing on the optical properties of shallow cumulus clouds. I completed it in 20
 of Geophysics of the same department, while spending roughly half of each year as a visiting scholar
 at the National Center for Atmospheric Research (NCAR) in Boulder, Colorado, where
 Dr. Wojciech W. Grabowski, a senior researcher there, advised my doctoral research and was my main
-mentor. In 2025 I
-completed a Postgraduate Diploma in Management at the SGH Warsaw School of Economics, with a thesis
-on evolutionary ownership and machine learning of strategy.
+mentor.
 
 Before Dartmouth, I was a postdoctoral associate at the Courant Institute of Mathematical Sciences at
 NYU and at the Center for Prototype Climate Modeling at NYU Abu Dhabi, a research associate in the
 Department of Physics at the University of Wisconsin–Milwaukee, and a senior researcher at the
 Finnish Center for Artificial Intelligence and the Department of Computer Science of the University
 of Helsinki. I joined Dartmouth in 2022.
+
+In 2025 I completed a Postgraduate Diploma in Management at the SGH Warsaw School of Economics,
+where I specialized in data-driven strategy and decision making. My thesis was titled "Evolutionary
+Ownership and Machine Learning of Strategy: AI for Modeling Adaptive Management of Global
+Mission-Driven Ventures." The concept that interests me most in this area is
+evolutionary ownership: ownership designed from the outset to evolve smoothly and legally over time,
+so that a venture can keep growing and thriving while its mission is preserved. It is a natural
+bridge to dynamical systems, which study how a system can keep changing while something essential
+about it stays the same.
 
 ::::: {.about-tabs}
 
