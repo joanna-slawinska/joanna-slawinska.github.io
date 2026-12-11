@@ -16,12 +16,13 @@ I got my degrees at the Department of Physics of the University of Warsaw. I too
 with Honors in 2005 at its Institute of Astronomy, located in the Warsaw Observatory, working in
 astrophysics on asteroseismology under Prof. Wojciech A. Dziembowski, a world-renowned expert in
 stellar pulsations and evolution and the Polish founder of astero- and helioseismology. That work
-led to a study of the regular pulsation of two luminous blue variable stars in NGC 300. I stayed in
-Warsaw for my Ph.D., taken in 2011 at the Institute of Geophysics of the same department, in
-computational geophysics and fluid dynamics, with a dissertation on the impact of
-entrainment and mixing on the optical properties of shallow cumulus clouds. Throughout those years I
-spent roughly half of each year at the National Center for Atmospheric Research (NCAR) in Boulder,
-Colorado, where my mentor was Dr. Wojciech W. Grabowski, a senior researcher there. In 2025 I
+led to a study of the regular pulsation of two luminous blue variable stars in NGC 300. My Ph.D. was in
+computational geophysics and fluid dynamics, with a dissertation on the impact of entrainment and
+mixing on the optical properties of shallow cumulus clouds. I completed it in 2011 at the Institute
+of Geophysics of the same department, while spending roughly half of each year as a visiting scholar
+at the National Center for Atmospheric Research (NCAR) in Boulder, Colorado, where
+Dr. Wojciech W. Grabowski, a senior researcher there, advised my doctoral research and was my main
+mentor. In 2025 I
 completed a Postgraduate Diploma in Management at the SGH Warsaw School of Economics, with a thesis
 on evolutionary ownership and machine learning of strategy.
 
