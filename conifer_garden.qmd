@@ -10,13 +10,16 @@ include-in-header:
 
 <!-- This page is not linked from the menu or the home page. It is reached only by its address:
      https://joanna-slawinska.github.io/conifer_garden.html
-     The photos live in images/trees/ (full size) and images/trees/thumbs/ (small versions for the grid). -->
+     The photos live in images/trees/ (full size) and images/trees/thumbs/ (small versions for the grid).
+     The complete set of 55 photos, with its original numbering, is kept on my_ornamental_lab.qmd. -->
 
 ::: {.tg-intro}
 These photos show the conifers planted in the garden in the summers of 2025 and 2026, as they
-looked on 15 December 2026, at the beginning of their first or second winter. So far the winter has
-been mild, with no significant snowfall, as expected in an El Niño year. Select any of the 55 photos
-to enlarge it and to see its file name and the time it was taken.
+looked on 15 December 2026, at the beginning of their first or second winter. All are young plants,
+suited to the hardiness zone they are planted in (USDA zone 5a, Lebanon, New Hampshire). So far the
+winter has been mild, with no significant snowfall, as expected in an El Niño year. Each photo is
+labelled with the botanical name of the plant, followed by its English name. Select any of the
+39 photos to enlarge it and to see its file name and the time it was taken.
 :::
 
 ```{=html}
@@ -28,14 +31,14 @@ to enlarge it and to see its file name and the time it was taken.
 .tg-grid::after { content: ""; flex-grow: 1000000; }
 .tg-item {
   --h: 260px;
-  position: relative; display: block; overflow: hidden; border-radius: 4px;
+  display: flex; flex-direction: column; min-width: 0; margin: 0; overflow: hidden; border-radius: 6px;
   flex: calc(var(--r) * 100) 1 calc(var(--r) * var(--h));
-  aspect-ratio: var(--r);
-  background: #e6e9e7; cursor: zoom-in;
+  background: rgba(255, 255, 255, 0.9); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
 }
-.tg-item img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease; }
-.tg-item:hover img, .tg-item:focus-visible img { transform: scale(1.03); }
-.tg-item:focus-visible { outline: 3px solid #00693e; outline-offset: 2px; }
+.tg-link { position: relative; display: block; overflow: hidden; aspect-ratio: var(--r); background: #e6e9e7; cursor: zoom-in; }
+.tg-link img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease; }
+.tg-link:hover img, .tg-link:focus-visible img { transform: scale(1.03); }
+.tg-link:focus-visible { outline: 3px solid #00693e; outline-offset: -3px; }
 .tg-num {
   position: absolute; top: 0.35rem; left: 0.35rem; min-width: 1.6rem; padding: 0.1rem 0.4rem;
   border-radius: 999px; background: rgba(0, 0, 0, 0.6); color: #fff;
@@ -48,17 +51,14 @@ to enlarge it and to see its file name and the time it was taken.
   background: linear-gradient(to top, rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0));
   opacity: 0; transition: opacity 0.2s ease; pointer-events: none;
 }
-.tg-item:hover .tg-cap, .tg-item:focus-visible .tg-cap { opacity: 1; }
+.tg-link:hover .tg-cap, .tg-link:focus-visible .tg-cap { opacity: 1; }
 .tg-cap-name { font-weight: 600; }
-.tg-play {
-  position: absolute; top: 50%; left: 50%; width: 3rem; height: 3rem; margin: -1.5rem 0 0 -1.5rem;
-  border-radius: 50%; background: rgba(0, 0, 0, 0.55); border: 2px solid #fff;
-}
-.tg-play::after {
-  content: ""; position: absolute; top: 50%; left: 54%; transform: translate(-50%, -50%);
-  border-style: solid; border-width: 0.55rem 0 0.55rem 0.9rem; border-color: transparent transparent transparent #fff;
-}
-@media (max-width: 575.98px) { .tg-item { --h: 150px; } .tg-grid { gap: 4px; } }
+.tg-label { padding: 0.4rem 0.6rem 0.5rem; font-size: 0.84rem; line-height: 1.3; color: #1d2420; text-align: left; }
+.tg-bot { display: block; font-weight: 600; }
+.tg-eng { display: block; color: #48524c; }
+.tg-note { display: block; margin-top: 0.1rem; color: #5d6761; font-size: 0.76rem; }
+.tg-tbn { font-weight: 400; font-style: italic; color: #5d6761; }
+@media (max-width: 575.98px) { .tg-item { --h: 150px; } .tg-grid { gap: 5px; } .tg-label { padding: 0.3rem 0.4rem 0.4rem; font-size: 0.76rem; } .tg-note { font-size: 0.7rem; } }
 @media (hover: none) { .tg-cap { display: none; } }
 
 .tg-box {
@@ -72,9 +72,10 @@ to enlarge it and to see its file name and the time it was taken.
 .tg-box.is-full .tg-stage { display: block; padding: 0; }
 .tg-box.is-full .tg-stage img { max-width: none; max-height: none; cursor: zoom-out; margin: 0 auto; }
 .tg-bar { flex: 0 0 auto; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0.2rem 1rem; padding: 0.7rem 1rem 0.9rem; text-align: center; font-size: 0.95rem; }
-.tg-bar-name { color: #d5dbd7; }
-.tg-bar-date { color: #d5dbd7; }
-.tg-bar-count { font-weight: 600; }
+.tg-bar-count { color: #d5dbd7; }
+.tg-bar-plant { font-weight: 600; }
+.tg-bar-plant .tg-bar-eng { font-weight: 400; }
+.tg-bar-file { flex-basis: 100%; color: #c3cbc6; font-size: 0.85rem; }
 .tg-bar-hint { flex-basis: 100%; color: #aab3ad; font-size: 0.8rem; }
 .tg-btn {
   position: absolute; z-index: 2; display: flex; align-items: center; justify-content: center;
@@ -89,232 +90,286 @@ to enlarge it and to see its file name and the time it was taken.
 .tg-box.is-full .tg-prev, .tg-box.is-full .tg-next { display: none; }
 @media (max-width: 575.98px) {
   .tg-stage { padding: 0.5rem 0.25rem 0; }
-  .tg-prev, .tg-next { top: auto; bottom: 4.6rem; transform: none; }
+  .tg-prev, .tg-next { top: 42%; background: rgba(0, 0, 0, 0.45); }
+  .tg-prev { left: 0.3rem; } .tg-next { right: 0.3rem; }
 }
-@media (prefers-reduced-motion: reduce) { .tg-item img, .tg-cap { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tg-link img, .tg-cap { transition: none; } }
 </style>
 
 <div class="tg-grid">
-  <a class="tg-item" href="images/trees/IMG_1727.jpg" style="--r:0.75" data-name="IMG_1727.HEIC" data-date="15 December 2026, 07:21" data-w="1500" data-h="2000" aria-label="Photo 1: IMG_1727.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1727.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">1</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1727.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1728.jpg" style="--r:0.75" data-name="IMG_1728.HEIC" data-date="15 December 2026, 07:21" data-w="1500" data-h="2000" aria-label="Photo 2: IMG_1728.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1728.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">2</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1728.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1729.jpg" style="--r:1.3333" data-name="IMG_1729.HEIC" data-date="15 December 2026, 07:21" data-w="2000" data-h="1500" aria-label="Photo 3: IMG_1729.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1729.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">3</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1729.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1730.jpg" style="--r:0.75" data-name="IMG_1730.HEIC" data-date="15 December 2026, 07:21" data-w="1500" data-h="2000" aria-label="Photo 4: IMG_1730.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1730.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">4</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1730.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1731.jpg" style="--r:0.75" data-name="IMG_1731.HEIC" data-date="15 December 2026, 07:21" data-w="1500" data-h="2000" aria-label="Photo 5: IMG_1731.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1731.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">5</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1731.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1732.jpg" style="--r:0.75" data-name="IMG_1732.HEIC" data-date="15 December 2026, 07:21" data-w="1500" data-h="2000" aria-label="Photo 6: IMG_1732.HEIC, 15 December 2026, 07:21">
-    <img src="images/trees/thumbs/IMG_1732.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">6</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1732.HEIC</span><span class="tg-cap-date">15 December 2026, 07:21</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1733.jpg" style="--r:1.3333" data-name="IMG_1733.HEIC" data-date="15 December 2026, 07:22" data-w="2000" data-h="1500" aria-label="Photo 7: IMG_1733.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1733.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">7</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1733.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1734.jpg" style="--r:0.75" data-name="IMG_1734.HEIC" data-date="15 December 2026, 07:22" data-w="1500" data-h="2000" aria-label="Photo 8: IMG_1734.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1734.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">8</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1734.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1735.jpg" style="--r:0.75" data-name="IMG_1735.HEIC" data-date="15 December 2026, 07:22" data-w="1500" data-h="2000" aria-label="Photo 9: IMG_1735.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1735.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">9</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1735.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1736.jpg" style="--r:0.75" data-name="IMG_1736.HEIC" data-date="15 December 2026, 07:22" data-w="1500" data-h="2000" aria-label="Photo 10: IMG_1736.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1736.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">10</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1736.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1737.jpg" style="--r:0.75" data-name="IMG_1737.HEIC" data-date="15 December 2026, 07:22" data-w="1500" data-h="2000" aria-label="Photo 11: IMG_1737.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1737.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">11</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1737.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1738.jpg" style="--r:0.75" data-name="IMG_1738.HEIC" data-date="15 December 2026, 07:22" data-w="1500" data-h="2000" aria-label="Photo 12: IMG_1738.HEIC, 15 December 2026, 07:22">
-    <img src="images/trees/thumbs/IMG_1738.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">12</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1738.HEIC</span><span class="tg-cap-date">15 December 2026, 07:22</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1739.jpg" style="--r:1.3333" data-name="IMG_1739.HEIC" data-date="15 December 2026, 07:23" data-w="2000" data-h="1500" aria-label="Photo 13: IMG_1739.HEIC, 15 December 2026, 07:23">
-    <img src="images/trees/thumbs/IMG_1739.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">13</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1739.HEIC</span><span class="tg-cap-date">15 December 2026, 07:23</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1740.jpg" style="--r:0.75" data-name="IMG_1740.HEIC" data-date="15 December 2026, 07:23" data-w="1500" data-h="2000" aria-label="Photo 14: IMG_1740.HEIC, 15 December 2026, 07:23">
-    <img src="images/trees/thumbs/IMG_1740.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">14</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1740.HEIC</span><span class="tg-cap-date">15 December 2026, 07:23</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1741.jpg" style="--r:1.3333" data-name="IMG_1741.HEIC" data-date="15 December 2026, 07:23" data-w="2000" data-h="1500" aria-label="Photo 15: IMG_1741.HEIC, 15 December 2026, 07:23">
-    <img src="images/trees/thumbs/IMG_1741.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">15</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1741.HEIC</span><span class="tg-cap-date">15 December 2026, 07:23</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1742.jpg" style="--r:1.3333" data-name="IMG_1742.HEIC" data-date="15 December 2026, 07:23" data-w="2000" data-h="1500" aria-label="Photo 16: IMG_1742.HEIC, 15 December 2026, 07:23">
-    <img src="images/trees/thumbs/IMG_1742.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">16</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1742.HEIC</span><span class="tg-cap-date">15 December 2026, 07:23</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1743.jpg" style="--r:0.75" data-name="IMG_1743.HEIC" data-date="15 December 2026, 07:23" data-w="1500" data-h="2000" aria-label="Photo 17: IMG_1743.HEIC, 15 December 2026, 07:23">
-    <img src="images/trees/thumbs/IMG_1743.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">17</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1743.HEIC</span><span class="tg-cap-date">15 December 2026, 07:23</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1745.jpg" style="--r:0.75" data-name="IMG_1745.HEIC" data-date="15 December 2026, 07:24" data-w="1500" data-h="2000" aria-label="Photo 18: IMG_1745.HEIC, 15 December 2026, 07:24">
-    <img src="images/trees/thumbs/IMG_1745.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">18</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1745.HEIC</span><span class="tg-cap-date">15 December 2026, 07:24</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1748.jpg" style="--r:0.75" data-name="IMG_1748.HEIC" data-date="15 December 2026, 07:24" data-w="1500" data-h="2000" aria-label="Photo 19: IMG_1748.HEIC, 15 December 2026, 07:24">
-    <img src="images/trees/thumbs/IMG_1748.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">19</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1748.HEIC</span><span class="tg-cap-date">15 December 2026, 07:24</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1750.jpg" style="--r:0.75" data-name="IMG_1750.HEIC" data-date="15 December 2026, 07:24" data-w="1500" data-h="2000" aria-label="Photo 20: IMG_1750.HEIC, 15 December 2026, 07:24">
-    <img src="images/trees/thumbs/IMG_1750.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">20</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1750.HEIC</span><span class="tg-cap-date">15 December 2026, 07:24</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1753.jpg" style="--r:0.75" data-name="IMG_1753.HEIC" data-date="15 December 2026, 07:25" data-w="1500" data-h="2000" aria-label="Photo 21: IMG_1753.HEIC, 15 December 2026, 07:25">
-    <img src="images/trees/thumbs/IMG_1753.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">21</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1753.HEIC</span><span class="tg-cap-date">15 December 2026, 07:25</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1757.jpg" style="--r:1.3333" data-name="IMG_1757.HEIC" data-date="15 December 2026, 07:25" data-w="2000" data-h="1500" aria-label="Photo 22: IMG_1757.HEIC, 15 December 2026, 07:25">
-    <img src="images/trees/thumbs/IMG_1757.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">22</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1757.HEIC</span><span class="tg-cap-date">15 December 2026, 07:25</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1760.jpg" style="--r:1.3333" data-name="IMG_1760.HEIC" data-date="15 December 2026, 07:25" data-w="2000" data-h="1500" aria-label="Photo 23: IMG_1760.HEIC, 15 December 2026, 07:25">
-    <img src="images/trees/thumbs/IMG_1760.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">23</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1760.HEIC</span><span class="tg-cap-date">15 December 2026, 07:25</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1763.jpg" style="--r:0.75" data-name="IMG_1763.HEIC" data-date="15 December 2026, 07:26" data-w="1500" data-h="2000" aria-label="Photo 24: IMG_1763.HEIC, 15 December 2026, 07:26">
-    <img src="images/trees/thumbs/IMG_1763.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">24</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1763.HEIC</span><span class="tg-cap-date">15 December 2026, 07:26</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1766.jpg" style="--r:0.75" data-name="IMG_1766.HEIC" data-date="15 December 2026, 07:27" data-w="1500" data-h="2000" aria-label="Photo 25: IMG_1766.HEIC, 15 December 2026, 07:27">
-    <img src="images/trees/thumbs/IMG_1766.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">25</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1766.HEIC</span><span class="tg-cap-date">15 December 2026, 07:27</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1767.jpg" style="--r:1.3333" data-name="IMG_1767.HEIC" data-date="15 December 2026, 07:28" data-w="2000" data-h="1500" aria-label="Photo 26: IMG_1767.HEIC, 15 December 2026, 07:28">
-    <img src="images/trees/thumbs/IMG_1767.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">26</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1767.HEIC</span><span class="tg-cap-date">15 December 2026, 07:28</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1768.jpg" style="--r:0.75" data-name="IMG_1768.HEIC" data-date="15 December 2026, 07:28" data-w="1500" data-h="2000" aria-label="Photo 27: IMG_1768.HEIC, 15 December 2026, 07:28">
-    <img src="images/trees/thumbs/IMG_1768.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">27</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1768.HEIC</span><span class="tg-cap-date">15 December 2026, 07:28</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1769.jpg" style="--r:0.75" data-name="IMG_1769.HEIC" data-date="15 December 2026, 07:28" data-w="1500" data-h="2000" aria-label="Photo 28: IMG_1769.HEIC, 15 December 2026, 07:28">
-    <img src="images/trees/thumbs/IMG_1769.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">28</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1769.HEIC</span><span class="tg-cap-date">15 December 2026, 07:28</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1770.jpg" style="--r:1.3333" data-name="IMG_1770.HEIC" data-date="15 December 2026, 07:28" data-w="2000" data-h="1500" aria-label="Photo 29: IMG_1770.HEIC, 15 December 2026, 07:28">
-    <img src="images/trees/thumbs/IMG_1770.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">29</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1770.HEIC</span><span class="tg-cap-date">15 December 2026, 07:28</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1771.jpg" style="--r:0.75" data-name="IMG_1771.HEIC" data-date="15 December 2026, 07:29" data-w="1500" data-h="2000" aria-label="Photo 30: IMG_1771.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1771.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">30</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1771.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1772.jpg" style="--r:1.3333" data-name="IMG_1772.HEIC" data-date="15 December 2026, 07:29" data-w="2000" data-h="1500" aria-label="Photo 31: IMG_1772.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1772.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">31</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1772.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1773.jpg" style="--r:0.75" data-name="IMG_1773.HEIC" data-date="15 December 2026, 07:29" data-w="1500" data-h="2000" aria-label="Photo 32: IMG_1773.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1773.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">32</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1773.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1774.jpg" style="--r:1.3333" data-name="IMG_1774.HEIC" data-date="15 December 2026, 07:29" data-w="2000" data-h="1500" aria-label="Photo 33: IMG_1774.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1774.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">33</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1774.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1775.jpg" style="--r:0.75" data-name="IMG_1775.HEIC" data-date="15 December 2026, 07:29" data-w="1500" data-h="2000" aria-label="Photo 34: IMG_1775.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1775.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">34</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1775.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1776.jpg" style="--r:1.3333" data-name="IMG_1776.HEIC" data-date="15 December 2026, 07:29" data-w="2000" data-h="1500" aria-label="Photo 35: IMG_1776.HEIC, 15 December 2026, 07:29">
-    <img src="images/trees/thumbs/IMG_1776.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">35</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1776.HEIC</span><span class="tg-cap-date">15 December 2026, 07:29</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1777.jpg" style="--r:0.75" data-name="IMG_1777.HEIC" data-date="15 December 2026, 07:30" data-w="1500" data-h="2000" aria-label="Photo 36: IMG_1777.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1777.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">36</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1777.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1778.jpg" style="--r:0.75" data-name="IMG_1778.HEIC" data-date="15 December 2026, 07:30" data-w="1500" data-h="2000" aria-label="Photo 37: IMG_1778.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1778.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">37</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1778.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1779.jpg" style="--r:0.75" data-name="IMG_1779.HEIC" data-date="15 December 2026, 07:30" data-w="1500" data-h="2000" aria-label="Photo 38: IMG_1779.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1779.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">38</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1779.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1780.jpg" style="--r:1.3333" data-name="IMG_1780.HEIC" data-date="15 December 2026, 07:30" data-w="2000" data-h="1500" aria-label="Photo 39: IMG_1780.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1780.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">39</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1780.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1781.jpg" style="--r:1.3333" data-name="IMG_1781.HEIC" data-date="15 December 2026, 07:30" data-w="2000" data-h="1500" aria-label="Photo 40: IMG_1781.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1781.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">40</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1781.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1782.jpg" style="--r:1.3333" data-name="IMG_1782.HEIC" data-date="15 December 2026, 07:30" data-w="2000" data-h="1500" aria-label="Photo 41: IMG_1782.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1782.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">41</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1782.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1783.jpg" style="--r:0.75" data-name="IMG_1783.HEIC" data-date="15 December 2026, 07:30" data-w="1500" data-h="2000" aria-label="Photo 42: IMG_1783.HEIC, 15 December 2026, 07:30">
-    <img src="images/trees/thumbs/IMG_1783.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">42</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1783.HEIC</span><span class="tg-cap-date">15 December 2026, 07:30</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1784.jpg" style="--r:1.3333" data-name="IMG_1784.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 43: IMG_1784.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1784.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">43</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1784.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1785.jpg" style="--r:1.3333" data-name="IMG_1785.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 44: IMG_1785.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1785.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">44</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1785.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1786.jpg" style="--r:1.3333" data-name="IMG_1786.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 45: IMG_1786.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1786.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">45</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1786.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1787.jpg" style="--r:1.3333" data-name="IMG_1787.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 46: IMG_1787.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1787.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">46</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1787.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1788.jpg" style="--r:1.3333" data-name="IMG_1788.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 47: IMG_1788.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1788.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">47</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1788.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1789.jpg" style="--r:0.75" data-name="IMG_1789.HEIC" data-date="15 December 2026, 07:31" data-w="1500" data-h="2000" aria-label="Photo 48: IMG_1789.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1789.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">48</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1789.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1790.jpg" style="--r:1.3333" data-name="IMG_1790.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 49: IMG_1790.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1790.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">49</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1790.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1791.jpg" style="--r:1.3333" data-name="IMG_1791.HEIC" data-date="15 December 2026, 07:31" data-w="2000" data-h="1500" aria-label="Photo 50: IMG_1791.HEIC, 15 December 2026, 07:31">
-    <img src="images/trees/thumbs/IMG_1791.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">50</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1791.HEIC</span><span class="tg-cap-date">15 December 2026, 07:31</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1792.jpg" style="--r:0.75" data-name="IMG_1792.HEIC" data-date="15 December 2026, 07:32" data-w="1500" data-h="2000" aria-label="Photo 51: IMG_1792.HEIC, 15 December 2026, 07:32">
-    <img src="images/trees/thumbs/IMG_1792.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">51</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1792.HEIC</span><span class="tg-cap-date">15 December 2026, 07:32</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1793.jpg" style="--r:0.75" data-name="IMG_1793.HEIC" data-date="15 December 2026, 07:32" data-w="1500" data-h="2000" aria-label="Photo 52: IMG_1793.HEIC, 15 December 2026, 07:32">
-    <img src="images/trees/thumbs/IMG_1793.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">52</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1793.HEIC</span><span class="tg-cap-date">15 December 2026, 07:32</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1794.jpg" style="--r:0.75" data-name="IMG_1794.HEIC" data-date="15 December 2026, 07:32" data-w="1500" data-h="2000" aria-label="Photo 53: IMG_1794.HEIC, 15 December 2026, 07:32">
-    <img src="images/trees/thumbs/IMG_1794.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">53</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1794.HEIC</span><span class="tg-cap-date">15 December 2026, 07:32</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1795.jpg" style="--r:1.3333" data-name="IMG_1795.HEIC" data-date="15 December 2026, 07:32" data-w="2000" data-h="1500" aria-label="Photo 54: IMG_1795.HEIC, 15 December 2026, 07:32">
-    <img src="images/trees/thumbs/IMG_1795.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">54</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1795.HEIC</span><span class="tg-cap-date">15 December 2026, 07:32</span></span>
-  </a>
-  <a class="tg-item" href="images/trees/IMG_1796.jpg" style="--r:0.75" data-name="IMG_1796.HEIC" data-date="15 December 2026, 07:32" data-w="1500" data-h="2000" aria-label="Photo 55: IMG_1796.HEIC, 15 December 2026, 07:32">
-    <img src="images/trees/thumbs/IMG_1796.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">55</span>
-    <span class="tg-cap"><span class="tg-cap-name">IMG_1796.HEIC</span><span class="tg-cap-date">15 December 2026, 07:32</span></span>
-  </a>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1727.jpg" data-name="IMG_1727.HEIC" data-date="15 December 2026, 07:21" data-plant="Pinus parviflora ‘Bergman’" data-eng="Japanese White Pine" data-note="" data-num="1" data-w="1500" data-h="2000" aria-label="Photo 1: Pinus parviflora ‘Bergman’, Japanese White Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1727.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">1</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1727.HEIC</span><span>15 December 2026, 07:21</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus parviflora</em> ‘Bergman’</span><span class="tg-eng">Japanese White Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1728.jpg" data-name="IMG_1728.HEIC" data-date="15 December 2026, 07:21" data-plant="Pinus koraiensis ‘Blue Ball’" data-eng="Korean Pine" data-note="" data-num="2" data-w="1500" data-h="2000" aria-label="Photo 2: Pinus koraiensis ‘Blue Ball’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1728.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">2</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1728.HEIC</span><span>15 December 2026, 07:21</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Blue Ball’</span><span class="tg-eng">Korean Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1729.jpg" data-name="IMG_1729.HEIC" data-date="15 December 2026, 07:21" data-plant="Pinus parviflora ‘Fukuzumi’" data-eng="Japanese White Pine" data-note="" data-num="3" data-w="2000" data-h="1500" aria-label="Photo 3: Pinus parviflora ‘Fukuzumi’, Japanese White Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1729.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">3</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1729.HEIC</span><span>15 December 2026, 07:21</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus parviflora</em> ‘Fukuzumi’</span><span class="tg-eng">Japanese White Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1731.jpg" data-name="IMG_1731.HEIC" data-date="15 December 2026, 07:21" data-plant="Abies sachalinensis ‘Gedreht’" data-eng="Sakhalin Fir" data-note="" data-num="4" data-w="1500" data-h="2000" aria-label="Photo 4: Abies sachalinensis ‘Gedreht’, Sakhalin Fir. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1731.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">4</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1731.HEIC</span><span>15 December 2026, 07:21</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Abies sachalinensis</em> ‘Gedreht’</span><span class="tg-eng">Sakhalin Fir</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1732.jpg" data-name="IMG_1732.HEIC" data-date="15 December 2026, 07:21" data-plant="Abies sibirica ‘Wiry’" data-eng="Siberian Fir" data-note="" data-num="5" data-w="1500" data-h="2000" aria-label="Photo 5: Abies sibirica ‘Wiry’, Siberian Fir. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1732.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">5</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1732.HEIC</span><span>15 December 2026, 07:21</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Abies sibirica</em> ‘Wiry’</span><span class="tg-eng">Siberian Fir</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1733.jpg" data-name="IMG_1733.HEIC" data-date="15 December 2026, 07:22" data-plant="Picea orientalis ‘Spring Frost’" data-eng="Oriental Spruce" data-note="" data-num="6" data-w="2000" data-h="1500" aria-label="Photo 6: Picea orientalis ‘Spring Frost’, Oriental Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1733.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">6</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1733.HEIC</span><span>15 December 2026, 07:22</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea orientalis</em> ‘Spring Frost’</span><span class="tg-eng">Oriental Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1734.jpg" data-name="IMG_1734.HEIC" data-date="15 December 2026, 07:22" data-plant="Pinus koraiensis ‘Morris Blue’" data-eng="Korean Pine" data-note="" data-num="7" data-w="1500" data-h="2000" aria-label="Photo 7: Pinus koraiensis ‘Morris Blue’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1734.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">7</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1734.HEIC</span><span>15 December 2026, 07:22</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Morris Blue’</span><span class="tg-eng">Korean Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1735.jpg" data-name="IMG_1735.HEIC" data-date="15 December 2026, 07:22" data-plant="Pinus contorta ‘Taylor’s Sunburst’" data-eng="Lodgepole Pine" data-note="" data-num="8" data-w="1500" data-h="2000" aria-label="Photo 8: Pinus contorta ‘Taylor’s Sunburst’, Lodgepole Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1735.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">8</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1735.HEIC</span><span>15 December 2026, 07:22</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus contorta</em> ‘Taylor’s Sunburst’</span><span class="tg-eng">Lodgepole Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1736.jpg" data-name="IMG_1736.HEIC" data-date="15 December 2026, 07:22" data-plant="Pinus thunbergii ‘Kyokko Yatsubusa’" data-eng="Japanese Black Pine" data-note="" data-num="9" data-w="1500" data-h="2000" aria-label="Photo 9: Pinus thunbergii ‘Kyokko Yatsubusa’, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1736.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">9</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1736.HEIC</span><span>15 December 2026, 07:22</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Kyokko Yatsubusa’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1737.jpg" data-name="IMG_1737.HEIC" data-date="15 December 2026, 07:22" data-plant="Pinus thunbergii ‘Banshosho’" data-eng="Japanese Black Pine" data-note="" data-num="10" data-w="1500" data-h="2000" aria-label="Photo 10: Pinus thunbergii ‘Banshosho’, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1737.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">10</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1737.HEIC</span><span>15 December 2026, 07:22</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Banshosho’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1739.jpg" data-name="IMG_1739.HEIC" data-date="15 December 2026, 07:23" data-plant="Abies veitchii ‘Emerald Frost’" data-eng="Veitch’s Fir" data-note="" data-num="11" data-w="2000" data-h="1500" aria-label="Photo 11: Abies veitchii ‘Emerald Frost’, Veitch’s Fir. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1739.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">11</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1739.HEIC</span><span>15 December 2026, 07:23</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Abies veitchii</em> ‘Emerald Frost’</span><span class="tg-eng">Veitch’s Fir</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1740.jpg" data-name="IMG_1740.HEIC" data-date="15 December 2026, 07:23" data-plant="Pinus thunbergii" data-eng="Japanese Black Pine" data-note="Regular species, not an ornamental cultivar; a full-size tree in future" data-num="12" data-w="1500" data-h="2000" aria-label="Photo 12: Pinus thunbergii, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1740.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">12</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1740.HEIC</span><span>15 December 2026, 07:23</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em></span><span class="tg-eng">Japanese Black Pine</span><span class="tg-note">Regular species, not an ornamental cultivar; a full-size tree in future</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1741.jpg" data-name="IMG_1741.HEIC" data-date="15 December 2026, 07:23" data-plant="Pinus koraiensis ‘Gee Broom’" data-eng="Korean Pine" data-note="" data-num="13" data-w="2000" data-h="1500" aria-label="Photo 13: Pinus koraiensis ‘Gee Broom’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1741.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">13</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1741.HEIC</span><span>15 December 2026, 07:23</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Gee Broom’</span><span class="tg-eng">Korean Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1742.jpg" data-name="IMG_1742.HEIC" data-date="15 December 2026, 07:23" data-plant="Juniperus chinensis ‘Shimpaku’" data-eng="Chinese Juniper" data-note="" data-num="14" data-w="2000" data-h="1500" aria-label="Photo 14: Juniperus chinensis ‘Shimpaku’, Chinese Juniper. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1742.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">14</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1742.HEIC</span><span>15 December 2026, 07:23</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Juniperus chinensis</em> ‘Shimpaku’</span><span class="tg-eng">Chinese Juniper</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1743.jpg" data-name="IMG_1743.HEIC" data-date="15 December 2026, 07:23" data-plant="Pinus kwangtungensis" data-eng="Kwangtung Pine" data-note="" data-num="15" data-w="1500" data-h="2000" aria-label="Photo 15: Pinus kwangtungensis, Kwangtung Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1743.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">15</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1743.HEIC</span><span>15 December 2026, 07:23</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus kwangtungensis</em></span><span class="tg-eng">Kwangtung Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1745-rotated.jpg" data-name="IMG_1745.HEIC" data-date="15 December 2026, 07:24" data-plant="Pinus mugo ‘Green Candle’" data-eng="Mugo Pine" data-note="" data-num="16" data-w="2000" data-h="1500" aria-label="Photo 16: Pinus mugo ‘Green Candle’, Mugo Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1745-rotated.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">16</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1745.HEIC</span><span>15 December 2026, 07:24</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus mugo</em> ‘Green Candle’</span><span class="tg-eng">Mugo Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1748.jpg" data-name="IMG_1748.HEIC" data-date="15 December 2026, 07:24" data-plant="Pinus densiflora ‘Burke’s Red Variegated’" data-eng="Japanese Red Pine" data-note="" data-num="17" data-w="1500" data-h="2000" aria-label="Photo 17: Pinus densiflora ‘Burke’s Red Variegated’, Japanese Red Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1748.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">17</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1748.HEIC</span><span>15 December 2026, 07:24</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus densiflora</em> ‘Burke’s Red Variegated’</span><span class="tg-eng">Japanese Red Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1750.jpg" data-name="IMG_1750.HEIC" data-date="15 December 2026, 07:24" data-plant="Pinus koraiensis ‘Anna’" data-eng="Korean Pine" data-note="" data-num="18" data-w="1500" data-h="2000" aria-label="Photo 18: Pinus koraiensis ‘Anna’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1750.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">18</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1750.HEIC</span><span>15 December 2026, 07:24</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Anna’</span><span class="tg-eng">Korean Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1753.jpg" data-name="IMG_1753.HEIC" data-date="15 December 2026, 07:25" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="19" data-w="1500" data-h="2000" aria-label="Photo 19: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1753.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">19</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1753.HEIC</span><span>15 December 2026, 07:25</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus peuce</em> ‘Maxine’</span><span class="tg-eng">Macedonian Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1757.jpg" data-name="IMG_1757.HEIC" data-date="15 December 2026, 07:25" data-plant="Picea omorika ‘Roter Austrieb’" data-eng="Serbian Spruce" data-note="" data-num="20" data-w="2000" data-h="1500" aria-label="Photo 20: Picea omorika ‘Roter Austrieb’, Serbian Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1757.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">20</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1757.HEIC</span><span>15 December 2026, 07:25</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea omorika</em> ‘Roter Austrieb’</span><span class="tg-eng">Serbian Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1763.jpg" data-name="IMG_1763.HEIC" data-date="15 December 2026, 07:26" data-plant="Pinus aristata ‘Lemon Frost’" data-eng="Bristlecone Pine" data-note="" data-num="21" data-w="1500" data-h="2000" aria-label="Photo 21: Pinus aristata ‘Lemon Frost’, Bristlecone Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1763.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">21</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1763.HEIC</span><span>15 December 2026, 07:26</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus aristata</em> ‘Lemon Frost’</span><span class="tg-eng">Bristlecone Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1770.jpg" data-name="IMG_1770.HEIC" data-date="15 December 2026, 07:28" data-plant="To be named" data-eng="" data-note="" data-num="22" data-w="2000" data-h="1500" aria-label="Photo 22: To be named. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1770.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">22</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1770.HEIC</span><span>15 December 2026, 07:28</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><span class="tg-tbn">To be named</span></span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1771.jpg" data-name="IMG_1771.HEIC" data-date="15 December 2026, 07:29" data-plant="Pinus thunbergii ‘Callie Jane’" data-eng="Japanese Black Pine" data-note="" data-num="23" data-w="1500" data-h="2000" aria-label="Photo 23: Pinus thunbergii ‘Callie Jane’, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1771.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">23</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1771.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Callie Jane’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1772.jpg" data-name="IMG_1772.HEIC" data-date="15 December 2026, 07:29" data-plant="Pinus thunbergii" data-eng="Japanese Black Pine" data-note="Regular species, not an ornamental cultivar; a full-size tree in future" data-num="24" data-w="2000" data-h="1500" aria-label="Photo 24: Pinus thunbergii, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1772.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">24</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1772.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em></span><span class="tg-eng">Japanese Black Pine</span><span class="tg-note">Regular species, not an ornamental cultivar; a full-size tree in future</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1773.jpg" data-name="IMG_1773.HEIC" data-date="15 December 2026, 07:29" data-plant="Pinus thunbergii ‘Aocha Matsu’" data-eng="Japanese Black Pine" data-note="" data-num="25" data-w="1500" data-h="2000" aria-label="Photo 25: Pinus thunbergii ‘Aocha Matsu’, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1773.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">25</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1773.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Aocha Matsu’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1774.jpg" data-name="IMG_1774.HEIC" data-date="15 December 2026, 07:29" data-plant="To be named" data-eng="" data-note="" data-num="26" data-w="2000" data-h="1500" aria-label="Photo 26: To be named. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1774.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">26</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1774.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><span class="tg-tbn">To be named</span></span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1775.jpg" data-name="IMG_1775.HEIC" data-date="15 December 2026, 07:29" data-plant="Pinus sylvestris ‘Candlelight’" data-eng="Scots Pine" data-note="" data-num="27" data-w="1500" data-h="2000" aria-label="Photo 27: Pinus sylvestris ‘Candlelight’, Scots Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1775.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">27</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1775.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus sylvestris</em> ‘Candlelight’</span><span class="tg-eng">Scots Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1776.jpg" data-name="IMG_1776.HEIC" data-date="15 December 2026, 07:29" data-plant="Pinus heldreichii ‘Irish Bell’" data-eng="Bosnian Pine" data-note="" data-num="28" data-w="2000" data-h="1500" aria-label="Photo 28: Pinus heldreichii ‘Irish Bell’, Bosnian Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1776.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">28</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1776.HEIC</span><span>15 December 2026, 07:29</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus heldreichii</em> ‘Irish Bell’</span><span class="tg-eng">Bosnian Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1777.jpg" data-name="IMG_1777.HEIC" data-date="15 December 2026, 07:30" data-plant="Pinus thunbergii ‘Aocha Matsu’" data-eng="Japanese Black Pine" data-note="" data-num="29" data-w="1500" data-h="2000" aria-label="Photo 29: Pinus thunbergii ‘Aocha Matsu’, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1777.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">29</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1777.HEIC</span><span>15 December 2026, 07:30</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Aocha Matsu’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1779.jpg" data-name="IMG_1779.HEIC" data-date="15 December 2026, 07:30" data-plant="Picea orientalis ‘Silver Seedling’" data-eng="Oriental Spruce" data-note="" data-num="30" data-w="1500" data-h="2000" aria-label="Photo 30: Picea orientalis ‘Silver Seedling’, Oriental Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1779.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">30</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1779.HEIC</span><span>15 December 2026, 07:30</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea orientalis</em> ‘Silver Seedling’</span><span class="tg-eng">Oriental Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1780.jpg" data-name="IMG_1780.HEIC" data-date="15 December 2026, 07:30" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="31" data-w="2000" data-h="1500" aria-label="Photo 31: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1780.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">31</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1780.HEIC</span><span>15 December 2026, 07:30</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus peuce</em> ‘Maxine’</span><span class="tg-eng">Macedonian Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1781.jpg" data-name="IMG_1781.HEIC" data-date="15 December 2026, 07:30" data-plant="Pinus pumila ‘Blue Lamp’" data-eng="Dwarf Siberian Pine" data-note="" data-num="32" data-w="2000" data-h="1500" aria-label="Photo 32: Pinus pumila ‘Blue Lamp’, Dwarf Siberian Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1781.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">32</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1781.HEIC</span><span>15 December 2026, 07:30</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus pumila</em> ‘Blue Lamp’</span><span class="tg-eng">Dwarf Siberian Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1783.jpg" data-name="IMG_1783.HEIC" data-date="15 December 2026, 07:30" data-plant="Pinus parviflora ‘Aoi’" data-eng="Japanese White Pine" data-note="" data-num="33" data-w="1500" data-h="2000" aria-label="Photo 33: Pinus parviflora ‘Aoi’, Japanese White Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1783.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">33</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1783.HEIC</span><span>15 December 2026, 07:30</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus parviflora</em> ‘Aoi’</span><span class="tg-eng">Japanese White Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1786.jpg" data-name="IMG_1786.HEIC" data-date="15 December 2026, 07:31" data-plant="Picea orientalis ‘Tidy Timm’" data-eng="Oriental Spruce" data-note="" data-num="34" data-w="2000" data-h="1500" aria-label="Photo 34: Picea orientalis ‘Tidy Timm’, Oriental Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1786.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">34</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1786.HEIC</span><span>15 December 2026, 07:31</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea orientalis</em> ‘Tidy Timm’</span><span class="tg-eng">Oriental Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1788.jpg" data-name="IMG_1788.HEIC" data-date="15 December 2026, 07:31" data-plant="Picea mariana ‘Michael Heims’" data-eng="Black Spruce" data-note="" data-num="35" data-w="2000" data-h="1500" aria-label="Photo 35: Picea mariana ‘Michael Heims’, Black Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1788.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">35</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1788.HEIC</span><span>15 December 2026, 07:31</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea mariana</em> ‘Michael Heims’</span><span class="tg-eng">Black Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1789.jpg" data-name="IMG_1789.HEIC" data-date="15 December 2026, 07:31" data-plant="Picea glauca ‘Little Monster’" data-eng="White Spruce" data-note="" data-num="36" data-w="1500" data-h="2000" aria-label="Photo 36: Picea glauca ‘Little Monster’, White Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1789.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">36</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1789.HEIC</span><span>15 December 2026, 07:31</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea glauca</em> ‘Little Monster’</span><span class="tg-eng">White Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/IMG_1790.jpg" data-name="IMG_1790.HEIC" data-date="15 December 2026, 07:31" data-plant="Pinus parviflora ‘Kinpo’" data-eng="Japanese White Pine" data-note="" data-num="37" data-w="2000" data-h="1500" aria-label="Photo 37: Pinus parviflora ‘Kinpo’, Japanese White Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1790.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">37</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1790.HEIC</span><span>15 December 2026, 07:31</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus parviflora</em> ‘Kinpo’</span><span class="tg-eng">Japanese White Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1793.jpg" data-name="IMG_1793.HEIC" data-date="15 December 2026, 07:32" data-plant="Picea koyamae ‘Bedgebury Blue’" data-eng="Koyama’s Spruce" data-note="" data-num="38" data-w="1500" data-h="2000" aria-label="Photo 38: Picea koyamae ‘Bedgebury Blue’, Koyama’s Spruce. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1793.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">38</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1793.HEIC</span><span>15 December 2026, 07:32</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Picea koyamae</em> ‘Bedgebury Blue’</span><span class="tg-eng">Koyama’s Spruce</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/IMG_1796.jpg" data-name="IMG_1796.HEIC" data-date="15 December 2026, 07:32" data-plant="Pinus thunbergii" data-eng="Japanese Black Pine" data-note="Regular species, not an ornamental cultivar; a full-size tree in future" data-num="39" data-w="1500" data-h="2000" aria-label="Photo 39: Pinus thunbergii, Japanese Black Pine. Enlarge.">
+      <img src="images/trees/thumbs/IMG_1796.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">39</span>
+      <span class="tg-cap"><span class="tg-cap-name">IMG_1796.HEIC</span><span>15 December 2026, 07:32</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em></span><span class="tg-eng">Japanese Black Pine</span><span class="tg-note">Regular species, not an ornamental cultivar; a full-size tree in future</span></figcaption>
+  </figure>
 </div>
 
 <div class="tg-box" id="tg-box" role="dialog" aria-modal="true" aria-label="Enlarged picture" hidden>
@@ -324,21 +379,21 @@ to enlarge it and to see its file name and the time it was taken.
   <div class="tg-stage"></div>
   <div class="tg-bar">
     <span class="tg-bar-count"></span>
-    <span class="tg-bar-name"></span>
-    <span class="tg-bar-date"></span>
+    <span class="tg-bar-plant"></span>
+    <span class="tg-bar-file"></span>
     <span class="tg-bar-hint"></span>
   </div>
 </div>
 
 <script>
 (function () {
-  var items = Array.prototype.slice.call(document.querySelectorAll(".tg-item"));
+  var items = Array.prototype.slice.call(document.querySelectorAll(".tg-link"));
   var box = document.getElementById("tg-box");
   if (!items.length || !box) return;
   document.body.appendChild(box); // keep it above the site's top bar
   var stage = box.querySelector(".tg-stage");
-  var nameEl = box.querySelector(".tg-bar-name");
-  var dateEl = box.querySelector(".tg-bar-date");
+  var plantEl = box.querySelector(".tg-bar-plant");
+  var fileEl = box.querySelector(".tg-bar-file");
   var countEl = box.querySelector(".tg-bar-count");
   var hintEl = box.querySelector(".tg-bar-hint");
   var current = -1, opener = null, touchX = null;
@@ -346,31 +401,23 @@ to enlarge it and to see its file name and the time it was taken.
   function show(i) {
     current = (i + items.length) % items.length;
     var a = items[current];
-    var isVideo = a.hasAttribute("data-video");
     box.classList.remove("is-full");
     stage.innerHTML = "";
-    var el;
-    if (isVideo) {
-      el = document.createElement("video");
-      el.src = a.getAttribute("href");
-      el.poster = a.getAttribute("data-poster");
-      el.controls = true; el.loop = true; el.muted = true; el.autoplay = true; el.playsInline = true;
-      el.setAttribute("aria-label", "Video " + a.getAttribute("data-name"));
-    } else {
-      el = document.createElement("img");
-      el.src = a.getAttribute("href");
-      el.width = a.getAttribute("data-w"); el.height = a.getAttribute("data-h");
-      el.alt = "Photo " + (current + 1) + ", " + a.getAttribute("data-name") + ", taken " + a.getAttribute("data-date");
-      el.addEventListener("click", function (e) { e.stopPropagation(); toggleFull(); });
-    }
+    var el = document.createElement("img");
+    el.src = a.getAttribute("href");
+    el.width = a.getAttribute("data-w"); el.height = a.getAttribute("data-h");
+    el.alt = "Photo " + a.getAttribute("data-num") + ": " + a.getAttribute("data-plant") + (a.getAttribute("data-eng") ? ", " + a.getAttribute("data-eng") : "") + ". Taken " + a.getAttribute("data-date") + ".";
+    el.addEventListener("click", function (e) { e.stopPropagation(); toggleFull(); });
     stage.appendChild(el);
-    nameEl.textContent = a.getAttribute("data-name");
-    dateEl.textContent = a.getAttribute("data-date");
+    // plant name: copied from the caption under the thumbnail (botanical name in italics), then the English name
+    var fig = a.parentNode, bot = fig.querySelector(".tg-bot"), eng = a.getAttribute("data-eng"), note = a.getAttribute("data-note");
+    plantEl.innerHTML = bot ? bot.innerHTML : "";
+    if (eng) { var s = document.createElement("span"); s.className = "tg-bar-eng"; s.textContent = " (" + eng + ")"; plantEl.appendChild(s); }
+    fileEl.textContent = (note ? note + " \u00b7 " : "") + a.getAttribute("data-name") + " \u00b7 " + a.getAttribute("data-date");
     countEl.textContent = "Photo " + (current + 1) + " of " + items.length;
-    hintEl.textContent = isVideo ? "" : "Select the photo to see it at full size.";
+    hintEl.textContent = "Select the photo to see it at full size.";
     // warm the next photo
-    var n = items[(current + 1) % items.length];
-    if (!n.hasAttribute("data-video")) { var pre = new Image(); pre.src = n.getAttribute("href"); }
+    var pre = new Image(); pre.src = items[(current + 1) % items.length].getAttribute("href");
   }
   function toggleFull() {
     var on = box.classList.toggle("is-full");
@@ -405,7 +452,7 @@ to enlarge it and to see its file name and the time it was taken.
     else if (e.key === "ArrowLeft" && !box.classList.contains("is-full")) { show(current - 1); }
     else if (e.key === "ArrowRight" && !box.classList.contains("is-full")) { show(current + 1); }
     else if (e.key === "Tab") {
-      var f = box.querySelectorAll("button, video");
+      var f = box.querySelectorAll("button");
       var first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
