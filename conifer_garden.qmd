@@ -2,6 +2,7 @@
 title: "Conifer garden"
 toc: false
 search: false
+page-layout: full
 include-in-header:
   text: |
     <meta name="robots" content="noindex">
@@ -11,16 +12,22 @@ include-in-header:
      https://joanna-slawinska.github.io/conifer_garden.html
      The photos live in images/trees/ (full size) and images/trees/thumbs/ (small versions for the grid). -->
 
+::: {.tg-intro}
 These photos show the conifers planted in the garden in the summers of 2025 and 2026, as they
-looked on 15 December 2026, in their first or second winter. Select any of the 55 photos to enlarge
-it and to see its file name and the time it was taken.
+looked on 15 December 2026, at the beginning of their first or second winter. So far the winter has
+been mild, with no significant snowfall, as expected in an El Niño year. Select any of the 55 photos
+to enlarge it and to see its file name and the time it was taken.
+:::
 
 ```{=html}
 <style>
+.tg-intro { max-width: 60rem; }
 .tg-grid { display: flex; flex-wrap: wrap; gap: 6px; margin: 1.25rem 0 2rem; }
+/* Let the grid run almost the full width of the window, past the site's text column. */
+.tg-grid { position: relative; width: max(100%, calc(100vw - 4rem)); left: min(0px, calc(50% - 50vw + 2rem)); }
 .tg-grid::after { content: ""; flex-grow: 1000000; }
 .tg-item {
-  --h: 220px;
+  --h: 260px;
   position: relative; display: block; overflow: hidden; border-radius: 4px;
   flex: calc(var(--r) * 100) 1 calc(var(--r) * var(--h));
   aspect-ratio: var(--r);
@@ -55,7 +62,7 @@ it and to see its file name and the time it was taken.
 @media (hover: none) { .tg-cap { display: none; } }
 
 .tg-box {
-  position: fixed; inset: 0; z-index: 2000; display: flex; flex-direction: column;
+  position: fixed; inset: 0; z-index: 100000; display: flex; flex-direction: column;
   background: rgba(12, 15, 13, 0.96); color: #fff;
 }
 .tg-box[hidden] { display: none; }
@@ -328,6 +335,7 @@ it and to see its file name and the time it was taken.
   var items = Array.prototype.slice.call(document.querySelectorAll(".tg-item"));
   var box = document.getElementById("tg-box");
   if (!items.length || !box) return;
+  document.body.appendChild(box); // keep it above the site's top bar
   var stage = box.querySelector(".tg-stage");
   var nameEl = box.querySelector(".tg-bar-name");
   var dateEl = box.querySelector(".tg-bar-date");
