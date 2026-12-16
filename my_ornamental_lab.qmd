@@ -11,13 +11,14 @@ include-in-header:
 <!-- This page is not linked from the menu or the home page. It is reached only by its address:
      https://joanna-slawinska.github.io/my_ornamental_lab.html
      Backup copy of the conifer garden gallery as it stood on 15 December 2026: all 55 photos, in their
-     original order and numbering, with every name recorded so far. It uses the same photo files as
+     original order and numbering, with every name recorded so far. Photos replaced on 16 December 2026
+     keep the number of the photo they replaced; the two Silver Ghost photos are 33a and 33b. It uses the same photo files as
      conifer_garden.qmd, in images/trees/ and images/trees/thumbs/. -->
 
 ::: {.tg-intro}
 These photos show the conifers planted in the garden in the summers of 2025 and 2026, as they
-looked on 15 December 2026, at the beginning of their first or second winter. So far the winter has
-been mild, with no significant snowfall, as expected in an El Niño year. Select any of the 55 photos
+looked on 15 and 16 December 2026, at the beginning of their first or second winter. So far the winter has
+been mild, with no significant snowfall, as expected in an El Niño year. Select any of the 56 photos
 to enlarge it and to see its file name and the date it was taken.
 :::
 
@@ -195,9 +196,9 @@ to enlarge it and to see its file name and the date it was taken.
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em></span><span class="tg-eng">Japanese Black Pine</span><span class="tg-note">Regular species, not an ornamental cultivar; a full-size tree in future</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:1.3333">
-    <a class="tg-link" href="images/trees/IMG_1741.jpg" data-name="IMG_1741.HEIC" data-date="15 December 2026" data-plant="Pinus koraiensis ‘Gee Broom’" data-eng="Korean Pine" data-note="" data-num="15" data-w="2000" data-h="1500" aria-label="Photo 15: Pinus koraiensis ‘Gee Broom’, Korean Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1741.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">15</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1741.HEIC</span><span>15 December 2026</span></span>
+    <a class="tg-link" href="images/trees/photo13.jpg" data-name="photo13.HEIC" data-date="16 December 2026" data-plant="Pinus koraiensis ‘Gee Broom’" data-eng="Korean Pine" data-note="" data-num="15" data-w="2000" data-h="1500" aria-label="Photo 15: Pinus koraiensis ‘Gee Broom’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo13.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">15</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo13.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Gee Broom’</span><span class="tg-eng">Korean Pine</span></figcaption>
   </figure>
@@ -209,16 +210,16 @@ to enlarge it and to see its file name and the date it was taken.
     <figcaption class="tg-label"><span class="tg-bot"><em>Juniperus chinensis</em> ‘Shimpaku’</span><span class="tg-eng">Chinese Juniper</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1743.jpg" data-name="IMG_1743.HEIC" data-date="15 December 2026" data-plant="Pinus kwangtungensis" data-eng="Kwangtung Pine" data-note="" data-num="17" data-w="1500" data-h="2000" aria-label="Photo 17: Pinus kwangtungensis, Kwangtung Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1743.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">17</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1743.HEIC</span><span>15 December 2026</span></span>
+    <a class="tg-link" href="images/trees/photo15.jpg" data-name="photo15.HEIC" data-date="16 December 2026" data-plant="Pinus kwangtungensis" data-eng="Kwangtung Pine" data-note="" data-num="17" data-w="1500" data-h="2000" aria-label="Photo 17: Pinus kwangtungensis, Kwangtung Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo15.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">17</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo15.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus kwangtungensis</em></span><span class="tg-eng">Kwangtung Pine</span></figcaption>
   </figure>
-  <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1745.jpg" data-name="IMG_1745.HEIC" data-date="15 December 2026" data-plant="Pinus mugo ‘Green Candle’" data-eng="Mugo Pine" data-note="" data-num="18" data-w="1500" data-h="2000" aria-label="Photo 18: Pinus mugo ‘Green Candle’, Mugo Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1745.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">18</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1745.HEIC</span><span>15 December 2026</span></span>
+  <figure class="tg-item" style="--r:1.3333">
+    <a class="tg-link" href="images/trees/photo16.jpg" data-name="photo16.HEIC" data-date="16 December 2026" data-plant="Pinus mugo ‘Green Candle’" data-eng="Mugo Pine" data-note="" data-num="18" data-w="2000" data-h="1500" aria-label="Photo 18: Pinus mugo ‘Green Candle’, Mugo Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo16.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">18</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo16.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus mugo</em> ‘Green Candle’</span><span class="tg-eng">Mugo Pine</span></figcaption>
   </figure>
@@ -230,16 +231,16 @@ to enlarge it and to see its file name and the date it was taken.
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus densiflora</em> ‘Burke’s Red Variegated’</span><span class="tg-eng">Japanese Red Pine</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1750.jpg" data-name="IMG_1750.HEIC" data-date="15 December 2026" data-plant="Pinus koraiensis ‘Anna’" data-eng="Korean Pine" data-note="" data-num="20" data-w="1500" data-h="2000" aria-label="Photo 20: Pinus koraiensis ‘Anna’, Korean Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1750.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">20</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1750.HEIC</span><span>15 December 2026</span></span>
+    <a class="tg-link" href="images/trees/photo18.jpg" data-name="photo18.HEIC" data-date="16 December 2026" data-plant="Pinus koraiensis ‘Anna’" data-eng="Korean Pine" data-note="" data-num="20" data-w="1500" data-h="2000" aria-label="Photo 20: Pinus koraiensis ‘Anna’, Korean Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo18.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">20</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo18.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus koraiensis</em> ‘Anna’</span><span class="tg-eng">Korean Pine</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1753.jpg" data-name="IMG_1753.HEIC" data-date="15 December 2026" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="21" data-w="1500" data-h="2000" aria-label="Photo 21: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1753.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">21</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1753.HEIC</span><span>15 December 2026</span></span>
+    <a class="tg-link" href="images/trees/photo19.jpg" data-name="photo19.HEIC" data-date="16 December 2026" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="21" data-w="1500" data-h="2000" aria-label="Photo 21: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo19.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">21</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo19.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus peuce</em> ‘Maxine’</span><span class="tg-eng">Macedonian Pine</span></figcaption>
   </figure>
@@ -293,18 +294,18 @@ to enlarge it and to see its file name and the date it was taken.
     <figcaption class="tg-label"><span class="tg-bot"><span class="tg-tbn">To be named</span></span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:1.3333">
-    <a class="tg-link" href="images/trees/IMG_1770.jpg" data-name="IMG_1770.HEIC" data-date="15 December 2026" data-plant="To be named" data-eng="" data-note="" data-num="29" data-w="2000" data-h="1500" aria-label="Photo 29: To be named. Enlarge.">
+    <a class="tg-link" href="images/trees/IMG_1770.jpg" data-name="IMG_1770.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii ‘Callie Jane’" data-eng="Japanese Black Pine" data-note="" data-num="29" data-w="2000" data-h="1500" aria-label="Photo 29: Pinus thunbergii ‘Callie Jane’, Japanese Black Pine. Enlarge.">
       <img src="images/trees/thumbs/IMG_1770.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">29</span>
       <span class="tg-cap"><span class="tg-cap-name">IMG_1770.HEIC</span><span>15 December 2026</span></span>
     </a>
-    <figcaption class="tg-label"><span class="tg-bot"><span class="tg-tbn">To be named</span></span></figcaption>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Callie Jane’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1771.jpg" data-name="IMG_1771.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii ‘Callie Jane’" data-eng="Japanese Black Pine" data-note="" data-num="30" data-w="1500" data-h="2000" aria-label="Photo 30: Pinus thunbergii ‘Callie Jane’, Japanese Black Pine. Enlarge.">
+    <a class="tg-link" href="images/trees/IMG_1771.jpg" data-name="IMG_1771.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii ‘Aocha Matsu’" data-eng="Japanese Black Pine" data-note="" data-num="30" data-w="1500" data-h="2000" aria-label="Photo 30: Pinus thunbergii ‘Aocha Matsu’, Japanese Black Pine. Enlarge.">
       <img src="images/trees/thumbs/IMG_1771.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">30</span>
       <span class="tg-cap"><span class="tg-cap-name">IMG_1771.HEIC</span><span>15 December 2026</span></span>
     </a>
-    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Callie Jane’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Aocha Matsu’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:1.3333">
     <a class="tg-link" href="images/trees/IMG_1772.jpg" data-name="IMG_1772.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii" data-eng="Japanese Black Pine" data-note="Regular species, not an ornamental cultivar; a full-size tree in future" data-num="31" data-w="2000" data-h="1500" aria-label="Photo 31: Pinus thunbergii, Japanese Black Pine. Enlarge.">
@@ -314,23 +315,30 @@ to enlarge it and to see its file name and the date it was taken.
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em></span><span class="tg-eng">Japanese Black Pine</span><span class="tg-note">Regular species, not an ornamental cultivar; a full-size tree in future</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1773.jpg" data-name="IMG_1773.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii ‘Aocha Matsu’" data-eng="Japanese Black Pine" data-note="" data-num="32" data-w="1500" data-h="2000" aria-label="Photo 32: Pinus thunbergii ‘Aocha Matsu’, Japanese Black Pine. Enlarge.">
+    <a class="tg-link" href="images/trees/IMG_1773.jpg" data-name="IMG_1773.HEIC" data-date="15 December 2026" data-plant="Pinus thunbergii ‘Thunderhead’" data-eng="Japanese Black Pine" data-note="" data-num="32" data-w="1500" data-h="2000" aria-label="Photo 32: Pinus thunbergii ‘Thunderhead’, Japanese Black Pine. Enlarge.">
       <img src="images/trees/thumbs/IMG_1773.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">32</span>
       <span class="tg-cap"><span class="tg-cap-name">IMG_1773.HEIC</span><span>15 December 2026</span></span>
     </a>
-    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Aocha Matsu’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
-  </figure>
-  <figure class="tg-item" style="--r:1.3333">
-    <a class="tg-link" href="images/trees/IMG_1774.jpg" data-name="IMG_1774.HEIC" data-date="15 December 2026" data-plant="To be named" data-eng="" data-note="" data-num="33" data-w="2000" data-h="1500" aria-label="Photo 33: To be named. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1774.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">33</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1774.HEIC</span><span>15 December 2026</span></span>
-    </a>
-    <figcaption class="tg-label"><span class="tg-bot"><span class="tg-tbn">To be named</span></span></figcaption>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus thunbergii</em> ‘Thunderhead’</span><span class="tg-eng">Japanese Black Pine</span></figcaption>
   </figure>
   <figure class="tg-item" style="--r:0.75">
-    <a class="tg-link" href="images/trees/IMG_1775.jpg" data-name="IMG_1775.HEIC" data-date="15 December 2026" data-plant="Pinus sylvestris ‘Candlelight’" data-eng="Scots Pine" data-note="" data-num="34" data-w="1500" data-h="2000" aria-label="Photo 34: Pinus sylvestris ‘Candlelight’, Scots Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1775.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">34</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1775.HEIC</span><span>15 December 2026</span></span>
+    <a class="tg-link" href="images/trees/photo26a.jpg" data-name="photo26a.HEIC" data-date="16 December 2026" data-plant="Pinus bungeana ‘Silver Ghost’" data-eng="Lacebark Pine" data-note="" data-num="33a" data-w="1500" data-h="2000" aria-label="Photo 33a: Pinus bungeana ‘Silver Ghost’, Lacebark Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo26a.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">33a</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo26a.HEIC</span><span>16 December 2026</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus bungeana</em> ‘Silver Ghost’</span><span class="tg-eng">Lacebark Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/photo26b.jpg" data-name="photo26b.HEIC" data-date="16 December 2026" data-plant="Pinus bungeana ‘Silver Ghost’" data-eng="Lacebark Pine" data-note="" data-num="33b" data-w="1500" data-h="2000" aria-label="Photo 33b: Pinus bungeana ‘Silver Ghost’, Lacebark Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo26b.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">33b</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo26b.HEIC</span><span>16 December 2026</span></span>
+    </a>
+    <figcaption class="tg-label"><span class="tg-bot"><em>Pinus bungeana</em> ‘Silver Ghost’</span><span class="tg-eng">Lacebark Pine</span></figcaption>
+  </figure>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/photo27.jpg" data-name="photo27.HEIC" data-date="16 December 2026" data-plant="Pinus sylvestris ‘Candlelight’" data-eng="Scots Pine" data-note="" data-num="34" data-w="1500" data-h="2000" aria-label="Photo 34: Pinus sylvestris ‘Candlelight’, Scots Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo27.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">34</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo27.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus sylvestris</em> ‘Candlelight’</span><span class="tg-eng">Scots Pine</span></figcaption>
   </figure>
@@ -362,10 +370,10 @@ to enlarge it and to see its file name and the date it was taken.
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Picea orientalis</em> ‘Silver Seedling’</span><span class="tg-eng">Oriental Spruce</span></figcaption>
   </figure>
-  <figure class="tg-item" style="--r:1.3333">
-    <a class="tg-link" href="images/trees/IMG_1780.jpg" data-name="IMG_1780.HEIC" data-date="15 December 2026" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="39" data-w="2000" data-h="1500" aria-label="Photo 39: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
-      <img src="images/trees/thumbs/IMG_1780.jpg" alt="" loading="lazy" decoding="async" width="640" height="480"><span class="tg-num" aria-hidden="true">39</span>
-      <span class="tg-cap"><span class="tg-cap-name">IMG_1780.HEIC</span><span>15 December 2026</span></span>
+  <figure class="tg-item" style="--r:0.75">
+    <a class="tg-link" href="images/trees/photo31.jpg" data-name="photo31.HEIC" data-date="16 December 2026" data-plant="Pinus peuce ‘Maxine’" data-eng="Macedonian Pine" data-note="" data-num="39" data-w="1500" data-h="2000" aria-label="Photo 39: Pinus peuce ‘Maxine’, Macedonian Pine. Enlarge.">
+      <img src="images/trees/thumbs/photo31.jpg" alt="" loading="lazy" decoding="async" width="360" height="480"><span class="tg-num" aria-hidden="true">39</span>
+      <span class="tg-cap"><span class="tg-cap-name">photo31.HEIC</span><span>16 December 2026</span></span>
     </a>
     <figcaption class="tg-label"><span class="tg-bot"><em>Pinus peuce</em> ‘Maxine’</span><span class="tg-eng">Macedonian Pine</span></figcaption>
   </figure>
@@ -525,7 +533,7 @@ to enlarge it and to see its file name and the date it was taken.
     plantEl.innerHTML = bot ? bot.innerHTML : "";
     if (eng) { var s = document.createElement("span"); s.className = "tg-bar-eng"; s.textContent = " (" + eng + ")"; plantEl.appendChild(s); }
     fileEl.textContent = (note ? note + " \u00b7 " : "") + a.getAttribute("data-name") + " \u00b7 " + a.getAttribute("data-date");
-    countEl.textContent = "Photo " + (current + 1) + " of " + items.length;
+    countEl.textContent = "Photo " + a.getAttribute("data-num");
     hintEl.textContent = "Select the photo to see it at full size.";
     // warm the next photo
     var pre = new Image(); pre.src = items[(current + 1) % items.length].getAttribute("href");
